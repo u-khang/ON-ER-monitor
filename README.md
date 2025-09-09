@@ -1,7 +1,7 @@
 # Ontario ER Monitor
 Use real-world healthcare data to compare emergency room wait times across selected Ontario hospitals and uncover trends or disparities.
 
-## 📁 Project Structure
+## Project Structure
 ```
 ├── data/                   # Raw and processed data files
 │   ├── raw/               # Original data downloads
@@ -14,7 +14,7 @@ Use real-world healthcare data to compare emergency room wait times across selec
 └── requirements.txt       # Python dependencies
 ```
 
-## Instructions
+## Setup Instructions
 
 ### 1. Install Dependencies
 ```bash
